@@ -70,6 +70,15 @@ const enPublicationsPageData = {
   type_one_title: "Journal Papers",
   type_one_items: [
     {
+      title: `Toward equitable and sustainable urban services: soft–hard convergence and the 2019 Action Plan in 299 Chinese cities`,
+      journal: "Sustainable Cities and Society",
+      status: "",
+      date: "2026",
+      link: "https://doi.org/10.1016/j.indic.2026.101448",
+      replication: "",
+      writers: ["Zekun Fan", "Zhihao He", "Zhong Zhang", "Weidong Qu*"],
+    },
+    {
       title: `When Policies Complement: Low-Carbon and Digital Infrastructure Pilots in China`,
       journal: "Environmental and Sustainability Indicators",
       status: "",
